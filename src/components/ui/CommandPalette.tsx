@@ -35,7 +35,6 @@ export default function CommandPalette() {
     const go = (id: string) => () => scrollToId(id);
     return [
       { id: "about", label: "About", hint: "GET /about", icon: ArrowRight, run: go("about") },
-      { id: "experience", label: "Experience", hint: "GET /experience", icon: ArrowRight, run: go("experience") },
       { id: "skills", label: "Skills", hint: "GET /skills", icon: ArrowRight, run: go("skills") },
       { id: "projects", label: "Projects", hint: "GET /projects", icon: ArrowRight, run: go("projects") },
       { id: "writing", label: "Writing", hint: "GET /writing", icon: ArrowRight, run: go("publications") },
